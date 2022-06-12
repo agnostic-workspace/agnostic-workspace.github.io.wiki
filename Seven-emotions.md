@@ -40,7 +40,7 @@
 * Enjoyable activity for participants, as long as the one that will end up the ‘loser’ still has a chance to win
 * Source of friendship
 
-# Relevance
+# RELEVANCE
 
 These systems drive big animals in their ability to survive and reproduce efficiently. At first sight, not all of them seem appropriate in the case of a synthetic agent's behavior. But firstly they are fundamental blocks of what we recognize as an animal's "normal behavior", and as such, play a crucial role in allowing a good communication/interface between the agent and humans.
 
