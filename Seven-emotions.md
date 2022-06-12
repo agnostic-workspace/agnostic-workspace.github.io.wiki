@@ -50,6 +50,6 @@ Secondly, they all make sense if you generalize them sufficiently:
 * **RAGE** - Solving a problem sometimes need the kind of clever behaviors triggered by the SEEKING system, but sometimes, brute forcing it can help. In its purest essence, RAGE is about reaching the solution in a hands-on, energetic way.
 * **FEAR** - That which drives the agent away from discomfort and undesired situations.
 * **LUST** - That which drives the agent towards comfort and desired situations.
-* **CARE** - In a user/tool relationship perspective, CARE makes the agent help the user.
-* **PANIC** - In the same perspective, PANIC lets the agent ask for help if it's not able to succeed alone.
-* **PLAY** - For learning purposes, PLAY allows gaming (roleplaying) behaviors.
+* **CARE** - In a user/tool relationship perspective, CARE makes the agent want to help the user.
+* **PANIC** - In the same perspective, PANIC lets the agent ask for help if it's not able to succeed alone. This is teaching/learning in front of an actual problem.
+* **PLAY** - For learning purposes, PLAY allows gaming (roleplaying) behaviors. This is teaching/learning by simulating future real (often social) situations.
