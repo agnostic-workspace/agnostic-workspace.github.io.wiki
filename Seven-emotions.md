@@ -39,3 +39,17 @@
 * Participants usually assume alternating dominant and submissive roles
 * Enjoyable activity for participants, as long as the one that will end up the ‘loser’ still has a chance to win
 * Source of friendship
+
+# Relevance
+
+These systems drive big animals in their ability to survive and reproduce efficiently. At first sight, not all of them seem appropriate in the case of a synthetic agent's behavior. But firstly they are fundamental blocks of what we recognize as an animal's "normal behavior", and as such, play a crucial role in allowing a good communication/interface between the agent and humans.
+
+Secondly, they all make sense if you generalize them sufficiently:
+
+* **SEEKING** - One of the most obvious systems, this one makes the agent follow a goal directed search, a bit like what Prolog does. It is definitely an essential system.
+* **RAGE** - Solving a problem sometimes need the kind of clever behaviors triggered by the SEEKING system, but sometimes, brute forcing it can help. In its purest essence, RAGE is about reaching the solution in a hands-on, energetic way.
+* **FEAR** - That which drives the agent away from discomfort and undesired situations.
+* **LUST** - That which drives the agent towards comfort and desired situations.
+* **CARE** - In a user/tool relationship perspective, CARE makes the agent help the user.
+* **PANIC** - In the same perspective, PANIC lets the agent ask for help if it's not able to succeed alone.
+* **PLAY** - For learning purposes, PLAY allows gaming (roleplaying) behaviors.
