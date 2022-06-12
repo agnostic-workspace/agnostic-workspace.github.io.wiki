@@ -1,4 +1,4 @@
-# Methodology
+# METHODOLOGY
 
 [source](http://www.cs.bath.ac.uk/~jjb/web/bod.html)
 
