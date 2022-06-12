@@ -44,12 +44,12 @@
 
 These systems drive big animals in their ability to survive and reproduce efficiently. At first sight, not all of them seem appropriate in the case of a synthetic agent's behavior. But firstly they are fundamental blocks of what we recognize as an animal's "normal behavior", and as such, play a crucial role in allowing a good communication/interface between the agent and humans.
 
-Secondly, they all make sense if you generalize them sufficiently:
+Secondly, they all make sense if you generalize them sufficiently and cast them:
 
-* **SEEKING** - One of the most obvious systems, this one makes the agent follow a goal directed search, a bit like what Prolog does. It is definitely an essential system.
-* **RAGE** - Solving a problem sometimes need the kind of clever behaviors triggered by the SEEKING system, but sometimes, brute forcing it can help. In its purest essence, RAGE is about reaching the solution in a hands-on, energetic way.
+* **SEEKING** - Basically a goal directed search, potentially with backtracking. It is definitely an essential system.
+* **RAGE** - In its purest essence, RAGE is about mobilizing resources to meet the needs, preparing for energetic action.
 * **FEAR** - That which drives the agent away from discomfort and undesired situations.
 * **LUST** - That which drives the agent towards comfort and desired situations.
 * **CARE** - In a user/tool relationship perspective, CARE makes the agent want to help the user.
 * **PANIC** - In the same perspective, PANIC lets the agent ask for help if it's not able to succeed alone. This is teaching/learning in front of an actual problem.
-* **PLAY** - For learning purposes, PLAY allows gaming (roleplaying) behaviors. This is teaching/learning by simulating future real (often social) situations.
+* **PLAY** - For learning purposes, PLAY allows gaming (roleplaying) behaviors. This is teaching/learning by simulating future real situations.
