@@ -1,1 +1,1 @@
-Welcome to the agnostic-workspace.github.io wiki!
+![AGI DEV LOG](https://github.com/agnostic-workspace/agnostic-workspace.github.io/raw/main/img/adl.png)
