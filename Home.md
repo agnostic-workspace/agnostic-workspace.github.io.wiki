@@ -1,5 +1,9 @@
 ![AGI DEV LOG](https://github.com/agnostic-workspace/agnostic-workspace.github.io/raw/main/img/adl.png)
 
+#### Y2022M07D14
+
+I'm gone another road. I designed what I call a "natural computer language", that is, a natural language that's natural for computers and easy for humans. Each word has an arity, and it's all that's needed to deterministically parse and stringify stuff. It's small, simple, powerful, and most importantly, [implemented](https://github.com/agnostic-workspace/agnostic-workspace.github.io/blob/main/js/natlang.js). 
+
 #### Y2022M07D11
 
 I tried a first straight & dumb approach for my storyteller. It's broken. The plan is to have "tellers" make a natural language description of a situation. A teller is a query, a [vector-object](https://github.com/stanleyfok/vector-object) (to store the "angle" of the description), and a natural language description builder, in other words a simple template that uses the bindings to build the description. The idea is that the parts of the situation that have been described are marked as "told", and ignored for the following descriptions, so the teller doesn't repeat itself. The angle thing lets you choose what features of the situation should be described first. But this is wrong, too straight. Some cells that have already been described might be parts of other descriptions, you can't just ignore them. And since the thing is broken anyway, I'll just start fresh again. There should be some kind of relevance score, for each possible thing to say.
