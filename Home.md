@@ -2,7 +2,7 @@
 
 #### Y2022M07D14
 
-I'm gone another road. I designed what I call a "natural computer language", that is, a natural language that's natural for computers and easy for humans. Each word has an arity, and it's all that's needed to deterministically parse and stringify stuff. It's small, simple, powerful, and most importantly, [implemented](https://github.com/agnostic-workspace/agnostic-workspace.github.io/blob/main/js/natlang.js). 
+I fixed the storyteller. Then I'm gone another road. I designed what I call a "natural computer language", that is, a natural language that's natural for computers and easy for humans. Each word has an arity, and it's all that's needed to deterministically parse and stringify stuff. It's small, simple, powerful, and most importantly, [implemented](https://github.com/agnostic-workspace/agnostic-workspace.github.io/blob/main/js/natlang.js). 
 
 #### Y2022M07D11
 
