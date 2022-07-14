@@ -2,7 +2,7 @@
 
 #### Y2022M07D14
 
-I fixed the storyteller. Then I'm gone another road. I designed what I call a "natural computer language", that is, a natural language that's natural for computers and easy for humans. Each word has an arity, and it's all that's needed to deterministically parse and stringify stuff. It's small, simple, powerful, and most importantly, [implemented](https://github.com/agnostic-workspace/agnostic-workspace.github.io/blob/main/js/natlang.js). 
+I fixed the storyteller. Then I'm gone another road. I designed what I call a "natural computer language", that is, a natural language that's natural for computers and easy for humans. Each word has an arity, and it's all that's needed to deterministically parse and stringify stuff. It's small, simple, powerful, and most importantly, [implemented](https://github.com/agnostic-workspace/agnostic-workspace.github.io/blob/main/js/natlang.js). Now I think that building an [upper ontology](https://en.wikipedia.org/wiki/Upper_ontology) (or worst, using an existing one) is wrong, because we work for the entire world, not for a few selected countries that would like to impose a convenient world-view with strong cultural bias. For the same reason, the natural computer language won't be based on English. But I started to study the [Natural Semantic Metalanguage](https://intranet.secure.griffith.edu.au/schools-departments/natural-semantic-metalanguage), which would probably form a good basis (the methodology is nice). It would be adapted to computer subjectivity. Then the vocabulary could be borrowed from a well established _a posteriori_ conlang like [Elefen](https://elefen.org/).
 
 #### Y2022M07D11
 
