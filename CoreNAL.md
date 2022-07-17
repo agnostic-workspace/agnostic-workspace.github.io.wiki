@@ -12,5 +12,5 @@ There's a gap between natural languages and programming languages, and this gap 
 * The grammar/syntax fits on a postcard. It is Polish, prefix notation all the way down, VSO.
 * The vocabulary is
     * based on [Natural Semantic Metalanguage](https://intranet.secure.griffith.edu.au/schools-departments/natural-semantic-metalanguage/in-brief),
-    * borrowed from [Elefen](https://elefen.org/) (a conlang),
+    * constructed by concatenating [Elefen](https://elefen.org/) words (ex: esloca, be somewhere),
     * unambiguous, ontologically & logically clear.
