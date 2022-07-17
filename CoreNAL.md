@@ -1,7 +1,7 @@
 
 
 
-# Core Natural Computer Language
+# Core Natural Agnostic Language
 
 CoreNCL is a conlang designed specifically for this project.
 
