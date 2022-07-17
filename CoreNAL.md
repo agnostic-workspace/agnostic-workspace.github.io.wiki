@@ -9,7 +9,7 @@ There's a gap between natural languages and programming languages, and this gap 
 
 * It doesn't try to feel natural for humans at all cost. Instead, it tries to be natural _for any agent_, humans, computers, aliens, angels, cats, you name it. Wait, no cats.
 * It is readable and writeable by humans.
-* The grammar/syntax fits on a postcard. It is Polish, prefix notation all the way down, VSO.
+* The grammar/syntax fits on a postcard. It is prefix notation all the way down, VSO.
 * The vocabulary is
     * based on [Natural Semantic Metalanguage](https://intranet.secure.griffith.edu.au/schools-departments/natural-semantic-metalanguage/in-brief),
     * constructed by concatenating [Elefen](https://elefen.org/) words (ex: esloca, be somewhere),
