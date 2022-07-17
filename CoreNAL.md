@@ -14,3 +14,8 @@ There's a gap between natural languages and programming languages, and this gap 
     * based on [Natural Semantic Metalanguage](https://intranet.secure.griffith.edu.au/schools-departments/natural-semantic-metalanguage/in-brief),
     * constructed by concatenating [Elefen](https://elefen.org/) words (ex: esloca, be somewhere),
     * unambiguous, ontologically & logically clear.
+
+## Why cats
+
+The truth is NSM is entangled in human cultures. Why would "people" be a prime, if the speaker is not human? Communication is not a human thing. Aliens in a distant galaxy (or cats in a distant future) would communicate, and then NSM would be different. Why should we care? Because we're currently teaching programs how to think, and there's no way a program can experience _what it's like to be human_.
+
