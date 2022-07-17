@@ -23,8 +23,8 @@ The truth is NSM is entangled in human cultures. Why would "people" be a prime, 
 
 1. You don't get away with English, especially if you're [Imprisonned in English](https://global.oup.com/academic/product/imprisoned-in-english-9780199321506?cc=fr&lang=en&), and think that we need to "reach a more universal, culture-independent perspective on things".
 
-2. A conlang lets you build words without ambiguity, without overloading, without polysemy.
+2. A conlang lets you build words without ambiguity, without overloading, without polysemy, ready to be grounded in direct subjective experience.
 
 ## Why Elefen
 
-Being an aposteriori language, based on Mediterranean languages, LFN feels comfortable and familiar.
+Being an aposteriori language, based on Mediterranean languages, LFN feels like a comfortable and familiar "cradle" language. It is richer and more capable than Toki Pona, but less ugly and awkward than Lojban.
