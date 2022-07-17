@@ -23,4 +23,8 @@ The truth is NSM is entangled in human cultures. Why would "people" be a prime, 
 
 1. You don't get away with English, especially if you're [Imprisonned in English](https://global.oup.com/academic/product/imprisoned-in-english-9780199321506?cc=fr&lang=en&), and think that we need to "reach a more universal, culture-independent perspective on things".
 
-2. It lets you build words without ambiguity, without overloading, without polysemy.
+2. A conlang lets you build words without ambiguity, without overloading, without polysemy.
+
+## Why Elefen
+
+Being an aposteriori language, based on Mediterranean languages, LFN feels comfortable and familiar.
