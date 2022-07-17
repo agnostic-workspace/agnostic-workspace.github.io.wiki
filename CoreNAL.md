@@ -19,3 +19,8 @@ There's a gap between natural languages and programming languages, and this gap 
 
 The truth is NSM is entangled in human cultures. Why would "people" be a prime, if the speaker is not human? Communication is not a human thing. Aliens in a distant galaxy (or cats in a distant future) would communicate, and then NSM would be different. Why should we care? Because we're currently teaching programs how to think, and there's no way a program can experience _what it's like to be human_.
 
+## Why a conlang
+
+1. You don't get away with English, especially if you're [Imprisonned in English](https://global.oup.com/academic/product/imprisoned-in-english-9780199321506?cc=fr&lang=en&), and think that we need to "reach a more universal, culture-independent perspective on things".
+
+2. It lets you build words without ambiguity, without overloading, without polysemy.
