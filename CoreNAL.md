@@ -57,9 +57,11 @@ Polysemy is avoided by creating special words. For example BE (SOMEWHERE) and BE
   * `Dato` (datum)
     * `Clase` (type)
     * `Mesaje` (message)
-    * `Cuantia` (quantity, count, size)
+    * `Cuantia` (quantity, count)
+    * `Grandia` (size)
     * `Evalua` (good/bad evaluation)
     * `Veria` (true/false, boolean)
+    * `Identia` (identity)
   * `Ajente` (agent)
   * 
 
