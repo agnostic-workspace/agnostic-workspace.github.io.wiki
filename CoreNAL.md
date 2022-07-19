@@ -59,5 +59,15 @@ Their meaning can be "kept fuzzy", as long as they are associated with a determi
     * NSM version: `SOMETHING~THING`
     * CoreNAL version: none
     * Comment: _Should disappear because we need typed stuff._
-  * 
+  * Subject/all
+    * NSM version: `PEOPLE`
+    * CoreNAL version: `TOTAJENTE`
+    * Type: `Agent List`
+  * Partonomy
+    * NSM version: `PART`
+    * CoreNAL: `PARTEDE`
+    * Comment: _Unsure about type and usage._
+  * Taxonomy
+    * NSM version: `KIND`
+    * CoreNAL: `CLASE`
 
