@@ -46,7 +46,9 @@ Their meaning can be "kept fuzzy", as long as they are associated with a determi
 
 Generally speaking, "humans" become "agents". Agents are things that CAN and that DO. Agents can be animals, humans, or programs.
 
-When 2 Elefen words are concatenated, if the last letter of the first word is the same as the first letter of the second word, we merge them, like this: TOTA + AJENTE = TOTAJENTE.
+When 2 Elefen words are concatenated, if the end of the first word is the same as beginning of the second word, we merge them, like this:
+- TOTA + AJENTE = TOTAJENTE
+- MULTE + TEMPO = MULTEMPO
 
 Polysemy is avoided by creating special words. For example BE (SOMEWHERE) and BE (SOMETHING/SOMEONE) would both be turned into the word ES of Elefen. This isn't satisfactory, so two words are created, ESITUA (ES+SITUA) and ESIDENTIA (ES+IDENTIA) to avoid ambiguity, and ease parsing/programming.
 
@@ -187,18 +189,49 @@ Polysemy is avoided by creating special words. For example BE (SOMEWHERE) and BE
   * Alienable possession
     * NSM version: (IS) MINE
     * CoreNAL: none
-    * Comment: _This one just doesn't make it through. Alienable possession is not some essential universal notion, but a complex human construct. Animals don't own things, they merely occupy a territory without conceptualizing it._
+    * Comment: _This one just doesn't make it through. Alienable possession is not some essential universal notion, but a complex human construct._
 * Life & death
   * Activity
     * NSM version: LIVE
     * CoreNAL: `ATIVA`
-    * Comment: _Life is what separates agents from objects. `ATIVA` means "is an agent"._
+    * Comment: _Life is what separates agents from objects. `ATIVA` means "is an active agent"._
   * Superstition
     * NSM version: DIE
     * CoreNAL: none
-    * Comment: _The idea that "DIE represents a deeper and more existential event than simply coming to the end of one’s life" doesn't make sense. We don't need "various notions of life after death"._
-
-
-
+    * Comment: _The idea that "DIE represents a deeper and more existential event than simply coming to the end of one’s life [...]", which would be "necessary to provide ingredients for various notions of life after death", smells like a really complex human construct._
+* Time
+  * Localization
+    * NSM version: TIME~WHEN
+    * CoreNAL: none
+    * Comment: _Welcome to the fuzzeria._
+  * Localization
+    * NSM version: TIME
+    * CoreNAL: `VES`
+    * Comment: _Like in "the next time it happens", or "every time"._
+  * Localization
+    * NSM version: TIME
+    * CoreNAL: `MOMENTO`
+    * Comment: _Like in "they arrived at the same time"._
+  * Duration
+    * NSM version: TIME
+    * CoreNAL: `TEMPO`
+    * Comment: _Like in "how much time does it take"._
+  * Deictic
+    * NSM version: NOW
+    * CoreNAL: `AORA`
+  * Converses
+    * NSM version: BEFORE
+    * CoreNAL: `ANTE`
+  * Converses
+    * NSM version: AFTER
+    * CoreNAL: `POS`
+  * Duration
+    * NSM version: A LONG TIME
+    * CoreNAL: `MULTEMPO`
+    * Comment: _Compared to what?_
+  * Duration
+    * NSM version: A SHORT TIME
+    * CoreNAL: `POCATEMPO`
+    * Comment: _Compared to what?_
 
 
