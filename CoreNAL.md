@@ -46,6 +46,10 @@ Their meaning can be "kept fuzzy", as long as they are associated with a determi
 
 Generally speaking, "humans" become "agents". Agents are things that CAN and that DO. Agents can be animals, humans, or programs.
 
+When 2 Elefen words are concatenated, if the last letter of the first word is the same as the first letter of the second word, we merge them, like this: TOTA + AJENTE = TOTAJENTE.
+
+Polysemy is avoided by creating special words. For example BE (SOMEWHERE) and BE (SOMETHING/SOMEONE) would both be turned into the word ES of Elefen. This isn't satisfactory, so two words are created, ESITUA (ES+SITUA) and ESIDENTIA (ES+IDENTIA) to avoid ambiguity, and ease parsing/programming.
+
 ## CoreNAL primes list
 
 * Substantive words
