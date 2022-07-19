@@ -27,4 +27,37 @@ The truth is NSM is entangled in human cultures. Why would "people" be a prime, 
 
 ## Why Elefen
 
-Being an aposteriori language, based on Mediterranean languages, LFN feels like a comfortable and familiar "cradle" language. It is richer and more capable than Toki Pona, but less ugly and awkward than Lojban.
+Being an a posteriori language, based on Mediterranean languages, LFN feels like a comfortable and familiar "cradle" language. It is richer and more capable than Toki Pona, less ugly and awkward than Lojban.
+
+# Primes dot filter dot convert dot concatenate
+
+I am not working on NSM primes, saying the list is wrong or something. I'm not working on it for decades, I'm not an expert, and my goal is different anyway. I just need to adapt this to my own work. This means filtering the primes, converting them into something I can use, and probably add a few ones.
+
+## Adaptation
+
+CoreNAL is meant to be a language for programs. Hence,
+* It must be universal, where "universal" means "whole universe" rather than "whole mankind",
+* It must be mathematically defined,
+* It must be grounded in a program's subjective experience.
+
+My primes need to be typed. They take arguments, and these arguments should have types.
+
+Their meaning can be "kept fuzzy", as long as they are associated with a determined calculation method.
+
+## CoreNAL primes list
+
+* Substantive words
+  * Subject/deictic
+    * NSM version: `I~ME`, `YOU`
+    * CoreNAL version: `ME`, `TU`
+    * Type: `Agent`
+  * Subject/some
+    * NSM version: `SOMEONE`
+    * CoreNAL version: `ALGAJENTE`
+    * Type: `Agent`
+  * Object/some
+    * NSM version: `SOMETHING~THING`
+    * CoreNAL version: none
+    * Comment: _Should disappear because we need typed stuff._
+  * 
+
