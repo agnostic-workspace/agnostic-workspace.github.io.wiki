@@ -154,8 +154,16 @@ Generally speaking, "humans" become "agents". Agents are things that CAN and tha
     * NSM version: WORDS
     * CoreNAL: `DATOS`
     * Comment: _We're using "data" instead of words, since it can be anything._
-
-
+  * Truth
+    * NSM version: TRUE
+    * CoreNAL: `VERA`
+* Dynamic
+  * Event
+    * NSM version: HAPPEN
+    * CoreNAL: `AVENI`
+  * Action
+    * NSM version: DO
+    * CoreNAL: `FA`
 
 
 
