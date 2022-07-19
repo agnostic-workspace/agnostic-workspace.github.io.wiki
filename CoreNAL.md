@@ -64,7 +64,10 @@ Polysemy is avoided by creating special words. For example BE (SOMEWHERE) and BE
     * `Identia` (identity)
   * `Ajente` (agent)
   * `Loca` (location)
-  * 
+  * `Momento` (moment)
+  * `Ves` (occurence)
+  * `Longia` (duration)
+
 
 ## CoreNAL primes list
 
