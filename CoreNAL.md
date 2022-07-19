@@ -67,6 +67,8 @@ Polysemy is avoided by creating special words. For example BE (SOMEWHERE) and BE
   * `Momento` (moment)
   * `Ves` (occurence)
   * `Longia` (duration)
+  * `Aveni` (event)
+    * `Ata` (action)
 
 
 ## CoreNAL primes list
