@@ -11,8 +11,8 @@ There's a gap between natural languages and programming languages, and this gap 
 * It is readable and writeable by humans.
 * The grammar/syntax fits on a postcard. It is prefix notation all the way down, VSO.
 * The vocabulary is
-    * based on [Natural Semantic Metalanguage](https://intranet.secure.griffith.edu.au/schools-departments/natural-semantic-metalanguage/in-brief),
-    * constructed by concatenating [Elefen](https://elefen.org/) words (ex: esloca, be somewhere),
+    * based on [Natural Semantic Metalanguage](https://intranet.secure.griffith.edu.au/schools-departments/natural-semantic-metalanguage/in-brief), NSM4 65-words version 2022,
+    * constructed by concatenating [Elefen](https://elefen.org/) words (ex: ESITUA, be somewhere),
     * unambiguous, ontologically & logically clear.
 
 ## Why cats
@@ -164,7 +164,18 @@ Generally speaking, "humans" become "agents". Agents are things that CAN and tha
   * Action
     * NSM version: DO
     * CoreNAL: `FA`
-
+  * Movement
+    * NSM version: MOVE
+    * CoreNAL: `MOVE`
+    * Comment: _This one will clearly need a little love._
+* State
+  * Situation
+    * NSM version: BE (SOMEWHERE), BE (WITH)
+    * CoreNAL: `ESITUA`
+    * Comment: __
+  * Identity
+    * NSM version: BE (SOMEONE/SOMETHING)
+    * CoreNAL: `ESIDENTIA`
 
 
 
