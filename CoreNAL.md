@@ -228,10 +228,42 @@ Polysemy is avoided by creating special words. For example BE (SOMEWHERE) and BE
   * Duration
     * NSM version: A LONG TIME
     * CoreNAL: `MULTEMPO`
-    * Comment: _Compared to what?_
+    * Comment: _Compared to what? Appears to be compound (big+duration). Might be deleted._
   * Duration
     * NSM version: A SHORT TIME
     * CoreNAL: `POCATEMPO`
-    * Comment: _Compared to what?_
+    * Comment: _Compared to what? Appears to be compound (small+duration). Might be deleted._
+* Space
+  * Localization
+    * NSM version: PLACE~WHERE
+    * CoreNAL: `LOCA`
+    * Comment: _For a program, that would be locations in a file system, in variables, or on the internet._
+  * Deictic
+    * NSM version: HERE
+    * CoreNAL: `ASI`
+  * Converses
+    * NSM version: ABOVE
+    * CoreNAL: `SUPRA`
+    * Comment: _Parent node is "above" its children in a tree._
+  * Converses
+    * NSM version: BELOW
+    * CoreNAL: `SU`
+    * Comment: _Child node is "below" its ancestors in a tree._
+  * Distance
+    * NSM version: FAR
+    * CoreNAL: none
+    * Comment: _Makes sense for a human, not for a program._
+  * Distance
+    * NSM version: NEAR
+    * CoreNAL: none
+    * Comment: _Makes sense for a human, not for a program._
+  * Containment
+    * NSM version: INSIDE
+    * CoreNAL: `AINTERNA`
+  * Contact
+    * NSM version: TOUCH
+    * CoreNAL: `ASEDE`
+    * Comment: _TOUCH is for a human, here we're talking about r/w "access"._
+
 
 
