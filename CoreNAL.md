@@ -264,6 +264,30 @@ Polysemy is avoided by creating special words. For example BE (SOMEWHERE) and BE
     * NSM version: TOUCH
     * CoreNAL: `ASEDE`
     * Comment: _TOUCH is for a human, here we're talking about r/w "access"._
-
+* Logic
+  * Negation
+    * NSM version: NOT
+    * CoreNAL: `NO`
+  * Capability
+    * NSM version: CAN
+    * CoreNAL: `POTE`
+  * Possibility
+    * NSM version: MAYBE
+    * CoreNAL: `CISA`
+  * Condition
+    * NSM version: IF
+    * CoreNAL: `SI`
+  * Causation
+    * NSM version: BECAUSE
+    * CoreNAL: `CAR`
+  * Intensification
+    * NSM version: VERY
+    * CoreNAL: `MULTE`
+  * Augmentation
+    * NSM version: MORE
+    * CoreNAL: `PLU`
+  * Similarity
+    * NSM version: LIKE
+    * CoreNAL: `COMO`
 
 
