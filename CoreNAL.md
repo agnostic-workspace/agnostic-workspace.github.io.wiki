@@ -176,14 +176,27 @@ Polysemy is avoided by creating special words. For example BE (SOMEWHERE) and BE
   * Situation
     * NSM version: BE (SOMEWHERE), BE (WITH)
     * CoreNAL: `ESITUA`
-    * Comment: __
+    * Comment: _Broadly situates something in its surroundings._
   * Identity
     * NSM version: BE (SOMEONE/SOMETHING)
     * CoreNAL: `ESIDENTIA`
-
-
-
-
+  * Existence
+    * NSM version: THERE IS
+    * CoreNAL: `ONAVE`
+* Possession
+  * Alienable possession
+    * NSM version: (IS) MINE
+    * CoreNAL: none
+    * Comment: _This one just doesn't make it through. Alienable possession is not some essential universal notion, but a complex human construct. Animals don't own things, they merely occupy a territory without conceptualizing it._
+* Life & death
+  * Activity
+    * NSM version: LIVE
+    * CoreNAL: `ATIVA`
+    * Comment: _Life is what separates agents from objects. `ATIVA` means "is an agent"._
+  * Superstition
+    * NSM version: DIE
+    * CoreNAL: none
+    * Comment: _The idea that "DIE represents a deeper and more existential event than simply coming to the end of one’s life" doesn't make sense. We don't need "various notions of life after death"._
 
 
 
