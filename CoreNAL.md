@@ -44,30 +44,125 @@ My primes need to be typed. They take arguments, and these arguments should have
 
 Their meaning can be "kept fuzzy", as long as they are associated with a determined calculation method.
 
+Generally speaking, "humans" become "agents". Agents are things that CAN and that DO. Agents can be animals, humans, or programs.
+
 ## CoreNAL primes list
 
 * Substantive words
   * Subject/deictic
-    * NSM version: `I~ME`, `YOU`
-    * CoreNAL version: `ME`, `TU`
+    * NSM version: I~ME, `YOU
+    * CoreNAL: `ME`, `TU`
     * Type: `Agent`
   * Subject/some
-    * NSM version: `SOMEONE`
-    * CoreNAL version: `ALGAJENTE`
+    * NSM version: SOMEONE
+    * CoreNAL: `ALGAJENTE`
     * Type: `Agent`
   * Object/some
-    * NSM version: `SOMETHING~THING`
-    * CoreNAL version: none
+    * NSM version: SOMETHING~THING
+    * CoreNAL: none
     * Comment: _Should disappear because we need typed stuff._
   * Subject/all
-    * NSM version: `PEOPLE`
-    * CoreNAL version: `TOTAJENTE`
+    * NSM version: PEOPLE
+    * CoreNAL: `TOTAJENTE`
     * Type: `Agent List`
   * Partonomy
-    * NSM version: `PART`
+    * NSM version: PART
     * CoreNAL: `PARTEDE`
     * Comment: _Unsure about type and usage._
   * Taxonomy
-    * NSM version: `KIND`
-    * CoreNAL: `CLASE`
+    * NSM version: KIND
+    * CoreNAL: `CLASEDE`
+  * Embodiment
+    * NSM version: BODY
+    * CoreNAL: `REALI`
+    * Comment: _Unclear. I suppose a running program would be the embodiment of its source code. The perceived would be the embodiment of the percept._
+* Determiners
+  * Reference/modifier
+    * NSM version: THIS
+    * CoreNAL: `ESTA`
+    * Comment: _Modifier version, must be applied to a substantive._
+  * Reference/stand-alone
+    * NSM version: THIS
+    * CoreNAL: `ESTACOSA`
+    * Comment: _Stand-alone version, points to what we're talking about._
+  * Similarity
+    * NSM version: THE SAME
+    * CoreNAL: `MESMA`
+  * Distinction
+    * NSM version: OTHER~ELSE
+    * CoreNAL: `OTRA`
+  * Count
+    * NSM version: ONE
+    * CoreNAL: `UN`
+  * Count
+    * NSM version: TWO
+    * CoreNAL: `DU`
+  * Selection
+    * NSM version: MUCH~MANY
+    * CoreNAL: `MULTE`
+  * Selection
+    * NSM version: LITTLE~FEW
+    * CoreNAL: `POCA`
+  * Selection
+    * NSM version: SOME
+    * CoreNAL: `ALGA`
+  * Selection
+    * NSM version: ALL
+    * CoreNAL: `TOTA`
+* Descriptors
+  * Evaluation
+    * NSM version: GOOD
+    * CoreNAL: `BONA`
+  * Evaluation
+    * NSM version: BAD
+    * CoreNAL: `MAL`
+  * Size
+    * NSM version: BIG
+    * CoreNAL: `GRANDE`
+  * Size
+    * NSM version: SMALL
+    * CoreNAL: `PETI`
+* Mental
+  * Processing
+    * NSM version: THINK
+    * CoreNAL: `PENSA`
+    * Comment: _For a program, calculating is thinking._
+  * Knowledge
+    * NSM version: KNOW
+    * CoreNAL: `SABE`
+  * Desire
+    * NSM version: WANT
+    * CoreNAL: `VOLESTENDE`
+  * Desire
+    * NSM version: DON'T WANT
+    * CoreNAL: `VOLEVITA`
+    * Comment: _This is not the absence of desire to reach, this is the presence of desire to avoid._
+  * Internal perception
+    * NSM version: FEEL
+    * CoreNAL: `SENTI`
+    * Comment: _This is interoception only._
+  * External perception
+    * NSM version: SEE, HEAR
+    * CoreNAL: `SENSA`
+    * Comment: _A program has an input, no matter what._
+* Communication
+  * Expression
+    * NSM version: SAY
+    * CoreNAL: `ESPRESA`
+    * Comment: _The NSM prime SAY is also used to communicate with gesture or tone of voice, so we're using "express" instead of "say"._
+  * Content
+    * NSM version: WORDS
+    * CoreNAL: `DATOS`
+    * Comment: _We're using "data" instead of words, since it can be anything._
+
+
+
+
+
+
+
+
+
+
+
 
