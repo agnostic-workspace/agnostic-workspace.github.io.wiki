@@ -56,13 +56,14 @@ Polysemy is avoided by creating special words. For example BE (SOMEWHERE) and BE
 * `Cosa` (thing)
   * `Dato` (datum)
     * `Clase` (type)
-    * `Testo` (text)
+    * `Espresa` (expression)
     * `Cuantia` (quantity, count)
     * `Grandia` (size)
     * `Evalua` (good/bad evaluation)
     * `Veria` (true/false, boolean)
     * `Identia` (identity)
   * `Ajente` (agent)
+  * `Loca` (location)
   * 
 
 ## CoreNAL primes list
