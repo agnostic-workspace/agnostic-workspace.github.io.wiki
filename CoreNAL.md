@@ -47,53 +47,87 @@ Their meaning can be "kept fuzzy", as long as they are associated with a determi
 Generally speaking, "humans" become "agents". Agents are things that CAN and that DO. Agents can be animals, humans, or programs.
 
 When 2 Elefen words are concatenated, if the end of the first word is the same as beginning of the second word, we merge them, like this:
-- TOTA + AJENTE = TOTAJENTE
 - MULTE + TEMPO = MULTEMPO
 
 Polysemy is avoided by creating special words. For example BE (SOMEWHERE) and BE (SOMETHING/SOMEONE) would both be turned into the word ES of Elefen. This isn't satisfactory, so two words are created, ESITUA (ES+SITUA) and ESIDENTIA (ES+IDENTIA) to avoid ambiguity, and ease parsing/programming.
+
+## Types
+
+* `Cosa` (thing)
+  * `Dato` (datum)
+    * `Clase` (type)
+    * `Mesaje` (message)
+    * `Cuantia` (quantity, count, size)
+    * `Evalua` (good/bad evaluation)
+    * `Veria` (true/false, boolean)
+  * `Ajente` (agent)
+  * 
 
 ## CoreNAL primes list
 
 * Substantive words
   * Subject/deictic
-    * NSM version: I~ME, `YOU
+    * NSM version: I~ME, YOU
     * CoreNAL: `ME`, `TU`
-    * Type: `Agent`
+    * Syntax
+      * `ME = Ajente`
+      * `TU = Ajente`
   * Subject/some
     * NSM version: SOMEONE
     * CoreNAL: `ALGAJENTE`
-    * Type: `Agent`
+    * Syntax
+      * `ALGAJENTE = Ajente`
   * Object/some
     * NSM version: SOMETHING~THING
-    * CoreNAL: none
+    * CoreNAL: `COSA`
     * Comment: _Should disappear because we need typed stuff._
+    * Syntax
+      * `COSA = Cosa`
   * Subject/all
     * NSM version: PEOPLE
-    * CoreNAL: `TOTAJENTE`
-    * Type: `Agent List`
+    * CoreNAL: `AJENTES`
+    * Syntax
+      * `AJENTES = Lista(Ajente)`
   * Partonomy
     * NSM version: PART
     * CoreNAL: `PARTEDE`
+    * Type: any
     * Comment: _Unsure about type and usage._
+    * Syntax
+      * `PARTEDE <Cosa> = Cosa`
   * Taxonomy
     * NSM version: KIND
     * CoreNAL: `CLASEDE`
+    * Comment: _Needs genls/isa distinction._
+    * Syntax
+      * `CLASEDE <Cosa> = Clase`
   * Embodiment
     * NSM version: BODY
     * CoreNAL: `REALI`
     * Comment: _Unclear. I suppose a running program would be the embodiment of its source code. The perceived would be the embodiment of the percept._
+    * Syntax
+      * `REALI <Cosa> = Cosa`
 * Determiners
   * Reference/modifier
     * NSM version: THIS
     * CoreNAL: `ESTA`
     * Comment: _Modifier version, must be applied to a substantive._
+    * Syntax
+      * `ESTA <Ajente> = Ajente`
+      * `ESTA <Ajente> = Ajente`
   * Reference/stand-alone
     * NSM version: THIS
     * CoreNAL: `ESTACOSA`
     * Comment: _Stand-alone version, points to what we're talking about._
+    * Type: any
+    * Syntax
+      * `ESTACOSA`
   * Similarity
     * NSM version: THE SAME
     * CoreNAL: `MESMA`
+    * Type: any
+    * Syntax
+      * `MESMA <Thing>`
   * Distinction
     * NSM version: OTHER~ELSE
     * CoreNAL: `OTRA`
