@@ -307,25 +307,176 @@ Polysemy is avoided by creating special words. For example BE (SOMEWHERE) and BE
     * NSM version: LIKE
     * CoreNAL: `COMO`
 
-## Syntax
+## Syntax draft
 
 ```
 
-PENSA
-SABE
-VOLESTENDE
-VOLEVITA
-SENTI
-SENSA
-ESPRESA
-AVENI
-FA
-MOVE
-ESIDENTIA
-ESITUA
-ONAVE
-ASEDE
-POTE
+someone thinks (something good/bad) about something
 
+    PENSA <Ajente> EVALUA <Evalua> <Cosa>
+
+someone thinks like this: "--"
+
+    PENSA <Ajente> COMO <Testo>
+
+someone thinks that (...)
+
+    PENSA <Ajente> <Frase>
+
+someone knows something
+someone knows that (...)
+
+    SABE <Ajente> <Frase>
+
+someone knows something about something
+
+    SABE <Ajente> SUR <Dato> <Cosa>
+
+someone knows when/where/who/what/why (...)
+
+    SABE <Ajente> CUANDO <Frase>
+    SABE <Ajente> DO <Frase>
+    SABE <Ajente> CI <Frase>
+    SABE <Ajente> CUAL <Frase>
+    SABE <Ajente> PERCE <Frase>
+
+someone wants something
+
+    VOLESTENDE <Ajente> <Frase>
+
+someone wants to do/know/... something
+
+    VOLESTENDE <Ajente> FA ERE <Ata>
+    VOLESTENDE <Ajente> SABE ERE <Frase>
+    ...
+
+someone wants someone to do/know/... something
+
+    VOLESTENDE <Ajente> FA <Ajente> <Ata>
+    VOLESTENDE <Ajente> SABE <Ajente> <Frase>
+    ...
+
+someone wants something to happen
+
+    VOLESTENDE <Ajente> AVENI <Aveni>
+
+idem
+    VOLEVITA
+
+someone feels (something good/bad) (in part of the body)
+
+    SENTI <Ajente> <Evalua>
+
+someone feels like this: "--"
+
+    SENTI <Ajente> COMO <Testo>
+
+someone sees/hears something
+
+    SENSA <Ajente> <Dato>
+
+someone says something
+
+    ESPRESA <Ajente> <Frase>
+
+someone says something to someone
+
+    ESPRESA <Ajente> A <Ajente> <Frase>
+
+someone says (something good/bad) about something
+
+    ESPRESA <Ajente> EVALUA <Evalua> <Cosa>
+
+someone says something like this: "--"
+
+    ESPRESA <Ajente> COMO <Testo>
+
+someone says something using something
+
+    ESPRESA <Ajente> PAR <Frase> <Cosa>
+
+something happens
+
+    AVENI <Aveni>
+
+something happens to someone/something
+
+    AVENI A <Cosa> <Aveni>
+
+something happens in a place
+
+    AVENI EN <Loca> <Aveni>
+
+someone does something
+
+    FA <Ajente> <Ata>
+
+someone does something to something
+
+    FA <Ajente> A <Ata> <Ajente>
+
+someone does something using something
+
+    FA <Ajente> PAR <Ata> <Cosa>
+
+someone does something with someone
+
+    FA CON <Ajente> <Ajente> <Ata>
+
+someone does (something good/bad) to someone
+
+    FA <Ajente> EVALUA <Evalua> <Ajente>
+
+someone moves in (some place)
+
+    MOVE <Ajente> <Loca>
+
+something is like something
+
+    ESIDENTIA <Cosa> COMO <Cosa>
+
+something is big/small
+
+    ESIDENTIA <Cosa> GRANDIA <Grandia>
+
+something is of (some kind)
+
+    ESIDENTIA <Cosa> CLASE <Clase>
+
+someone is who
+
+    ESIDENTIA <Ajente> CI
+
+something is in (some place)
+
+    ESITUA <Cosa> <Loca>
+
+someone is with someone
+
+    ESITUA <Ajente> CON <Ajente>
+
+there is something in (some place)
+
+    ONAVE ESITUA <Cosa> <Loca>
+
+there are (N) kinds of (some type)
+
+    ONAVE CONTA <Cuantia> CLASE <Clase>
+
+someone touches something
+
+    ASEDE <Ajente> <Cosa>
+
+someone can do something
+
+    POTE <Ajente> <Ata>
+
+someone must do something
+
+    NO NO POTE <Ajente> <Ata>
+
+(something good/bad) can happen
+
+    POTE <Evalua> AVENI ERE
 
 ```
