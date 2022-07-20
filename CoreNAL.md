@@ -56,7 +56,7 @@ Polysemy is avoided by creating special words. For example BE (SOMEWHERE) and BE
 * `Cosa` (thing)
   * `Dato` (datum)
     * `Clase` (type)
-    * `Espresa` (expression)
+    * `Frase` (sentence, expression)
     * `Cuantia` (quantity, count)
     * `Grandia` (size)
     * `Evalua` (good/bad evaluation)
@@ -310,5 +310,22 @@ Polysemy is avoided by creating special words. For example BE (SOMEWHERE) and BE
 ## Syntax
 
 ```
+
+PENSA
+SABE
+VOLESTENDE
+VOLEVITA
+SENTI
+SENSA
+ESPRESA
+AVENI
+FA
+MOVE
+ESIDENTIA
+ESITUA
+ONAVE
+ASEDE
+POTE
+
 
 ```
