@@ -77,65 +77,40 @@ Polysemy is avoided by creating special words. For example BE (SOMEWHERE) and BE
   * Subject/deictic
     * NSM version: I~ME, YOU
     * CoreNAL: `ME`, `TU`
-    * Syntax
-      * `ME = Ajente`
-      * `TU = Ajente`
   * Subject/some
     * NSM version: SOMEONE
     * CoreNAL: `ALGAJENTE`
-    * Syntax
-      * `ALGAJENTE = Ajente`
   * Object/some
     * NSM version: SOMETHING~THING
     * CoreNAL: `COSA`
     * Comment: _Should disappear because we need typed stuff._
-    * Syntax
-      * `COSA = Cosa`
   * Subject/all
     * NSM version: PEOPLE
     * CoreNAL: `AJENTES`
-    * Syntax
-      * `AJENTES = Lista(Ajente)`
   * Partonomy
     * NSM version: PART
     * CoreNAL: `PARTEDE`
-    * Type: any
     * Comment: _Unsure about type and usage._
-    * Syntax
-      * `PARTEDE <Cosa> = Cosa`
   * Taxonomy
     * NSM version: KIND
     * CoreNAL: `CLASEDE`
     * Comment: _Needs genls/isa distinction._
-    * Syntax
-      * `CLASEDE <Cosa> = Clase`
   * Embodiment
     * NSM version: BODY
     * CoreNAL: `REALI`
     * Comment: _Unclear. I suppose a running program would be the embodiment of its source code. The perceived would be the embodiment of the percept._
-    * Syntax
-      * `REALI <Cosa> = Cosa`
 * Determiners
   * Reference/modifier
     * NSM version: THIS
     * CoreNAL: `ESTA`
     * Comment: _Modifier version, must be applied to a substantive._
-    * Syntax
-      * `ESTA <Ajente> = Ajente`
-      * `ESTA <Ajente> = Ajente`
   * Reference/stand-alone
     * NSM version: THIS
     * CoreNAL: `ESTACOSA`
     * Comment: _Stand-alone version, points to what we're talking about._
-    * Type: any
-    * Syntax
-      * `ESTACOSA`
   * Similarity
     * NSM version: THE SAME
     * CoreNAL: `MESMA`
-    * Type: any
-    * Syntax
-      * `MESMA <Thing>`
   * Distinction
     * NSM version: OTHER~ELSE
     * CoreNAL: `OTRA`
