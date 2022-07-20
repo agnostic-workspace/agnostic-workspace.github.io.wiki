@@ -71,7 +71,7 @@ Polysemy is avoided by creating special words. For example BE (SOMEWHERE) and BE
     * `Ata` (action)
 
 
-## CoreNAL primes list
+## Primes conversion
 
 * Substantive words
   * Subject/deictic
@@ -307,4 +307,8 @@ Polysemy is avoided by creating special words. For example BE (SOMEWHERE) and BE
     * NSM version: LIKE
     * CoreNAL: `COMO`
 
+## Syntax
 
+```
+
+```
